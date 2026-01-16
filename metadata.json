@@ -1,0 +1,7 @@
+{
+  "name": "TopicPulse AI",
+  "description": "A super-intelligent topic-based intelligence feed that uses real-time AI to search, summarize, and discuss any topic with you.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
